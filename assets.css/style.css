@@ -1,0 +1,202 @@
+@import url("./global.css");
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: url("../img/Header.png");
+    background-size: 100% 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteiner-header {
+    width: 757px;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conteiner-header h1 {
+    margin: 0;
+    font: normal normal bold 56px/0% "Luckiest Guy";
+    color: rgba(255, 255, 255, 1);
+}
+
+.conteiner-header p {
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+    text-align: center;
+}
+
+.conteiner-header .container-button button {
+    border-radius: 40px;
+    font-size: 16px;
+    padding: 12px 22px;
+    border: 0;
+}
+
+.conteiner-header .container-button .button-2 {
+    background-color: rgba(35, 39, 42, 1);
+    color: rgba(255, 255, 255, 1);
+    margin-left: 20px;
+}
+
+.section {
+    width: 100%;
+    height: 448px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-text {
+    flex-basis: 500px;
+    flex-basis: 348px;
+}
+
+.container-text h1 {
+    font-size: 40px;
+}
+
+.container-text p {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.dark {
+    background-color: rgba(246, 246, 246, 1);
+}
+
+.section-4 {
+    width: 100%;
+    height: 744px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-4 .container-text-4 {
+    width: 800px;
+    text-align: center;
+}
+
+.section-4 .container-text-4 h1 {
+    font-size: 40px;
+}
+
+.section-4 .container-text-4 p {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.footer {
+    background-color: rgba(35, 39, 42, 1);
+    height: 134px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer img {
+    width: 230px;
+    height: 63px;
+}
+
+@media screen and (max-width: 428px) {
+
+    header {
+        background-size: cover;
+        background-position: center;
+    }
+
+    .conteiner-header {
+        align-items: start;
+        width: 381px;
+        height: 366px;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .conteiner-header h1 {
+        font-size: 32px;
+    }
+
+    .conteiner-header p {
+        text-align: start;
+    }
+
+    .conteiner-header .container-button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .conteiner-header .container-button button {
+        width: 100%;
+    }
+
+    .conteiner-header .container-button .button-2 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .section {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        padding: 10px 0;
+    }
+
+    .section img {
+        width: 379px;
+    }
+
+    .container-text {
+        width: 370px;
+        flex-basis: 0%;
+    }
+
+    .container-text h1 {
+        font-size: 24px;
+    }
+
+    .container-text p {
+        font-size: 16px;
+    }
+
+    .section-4 {
+        height: 468px;
+        display: flex;
+        flex-direction: column;
+        margin: 10px 0;
+    }
+
+    .section-4 .container-text-4 {
+        width: 370px;
+        text-align: center;
+    }
+
+    .section-4 img{
+        width: 379px;
+    }
+
+    .section-4 .container-text-4 h1 {
+        font-size: 25px;
+        text-align: start;
+    }
+
+    .section-4 .container-text-4 p {
+        font-size: 16px;
+        text-align: start;
+    }
+}
